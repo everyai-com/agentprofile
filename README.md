@@ -167,3 +167,19 @@ responsible disclosure.
 ## License
 
 [Apache-2.0](./LICENSE).
+
+---
+
+## Part of the everyai-com agent stack
+
+Open-source infrastructure for local-first, governed AI agents:
+
+- [distillory](https://github.com/everyai-com/distillory) — local-first memory engine that reasons at ingestion
+- [agent-ready](https://github.com/everyai-com/agent-ready) — turn any app into an MCP server + API + CLI, safe by default
+- [primer](https://github.com/everyai-com/primer) — live business context injected into any agent
+- [plainsync](https://github.com/everyai-com/plainsync) — local-first Markdown workspace for humans + agents
+- [argus](https://github.com/everyai-com/argus) — cloud-native software verification with parallel browser testing
+- [mintly-alternative](https://github.com/everyai-com/mintly-alternative) — self-hostable documentation layer for humans + AI agents
+- [talltrack](https://github.com/everyai-com/talltrack) — sales calls in, publishable content out
+
+Built by [Phanindra Reddy](https://github.com/everyai-com) · [magicteams.ai](https://magicteams.ai)
