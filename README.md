@@ -59,6 +59,32 @@ claude mcp add --transport http agentprofile https://agentprofile.everyai-com.wo
 ```
 </details>
 
+<details><summary><b>Codex CLI</b></summary>
+
+```bash
+export AGENTPROFILE_TOKEN="ap_…"
+codex mcp add agentprofile --url https://agentprofile.everyai-com.workers.dev/mcp --bearer-token-env-var AGENTPROFILE_TOKEN
+```
+Or, for a client that does OAuth discovery:
+```bash
+codex mcp add agentprofile --url https://agentprofile.everyai-com.workers.dev/mcp
+```
+</details>
+
+<details><summary><b>VS Code / Copilot</b></summary>
+
+```json
+{
+  "servers": {
+    "agentprofile": {
+      "type": "http",
+      "url": "https://agentprofile.everyai-com.workers.dev/mcp"
+    }
+  }
+}
+```
+</details>
+
 Or just run **`npx @magicteams_ai/agentprofile`** and it configures every client it finds.
 
 ## 60-second demo
