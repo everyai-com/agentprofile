@@ -90,20 +90,10 @@ export class ProfileDO extends DurableObject<Env> {
   }
 
   // ---- Embeddings (semantic recall) --------------------------------------
-  private static readonly EMBED_MODEL = "@cf/baai/bge-base-en-v1.5";
-
-  // Returns a Float32Array embedding, or null if Workers AI is unavailable.
-  private async embed(text: string): Promise<Float32Array | null> {
-    if (!this.env.AI) return null;
-    try {
-      const res = (await this.env.AI.run(ProfileDO.EMBED_MODEL, { text: [text] })) as {
-        data?: number[][];
-      };
-      const vec = res?.data?.[0];
-      return vec && vec.length ? new Float32Array(vec) : null;
-    } catch {
-      return null;
-    }
+  // Workers AI has been removed, so there are no embeddings: recall uses
+  // keyword search only.
+  private async embed(_text: string): Promise<Float32Array | null> {
+    return null;
   }
 
   // ---- Live sync (WebSocket) ---------------------------------------------

@@ -15,7 +15,6 @@ export interface Env {
   PROFILE: DurableObjectNamespace<ProfileDO>;
   OAUTH: DurableObjectNamespace<OAuthDO>;
   BUNDLES?: R2Bucket;
-  AI?: Ai;
   MODE: string;
   PUBLIC_BASE_URL: string;
 }
